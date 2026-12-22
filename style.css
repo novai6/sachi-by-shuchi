@@ -83,16 +83,16 @@ body.opening .top{z-index:31}
 .seams{pointer-events:none}
 .patch{position:absolute;overflow:hidden;will-change:transform;display:block;text-align:left}
 .patch img{width:100%;height:100%;object-fit:cover}
-.patch.words{background:#26408b;color:#fff;padding:0;
+.patch.words{background:#285676;color:#fff;padding:0;
   background-image:repeating-linear-gradient(45deg,#ffffff0b 0 1px,transparent 1px 3px),repeating-linear-gradient(-45deg,#0000001c 0 1px,transparent 1px 3px)}
 .patch.words>div{position:absolute;left:var(--px);right:var(--pr);top:50%;transform:translateY(-50%)}
 .patch.words p{margin-top:12px;line-height:1.35;max-width:22ch}
 
 /* ---------- the line-up ---------- */
 #looks{position:relative;height:calc(var(--small) - 30px);min-height:540px;display:grid;grid-template-rows:auto 1fr auto;padding-top:calc(60px + env(safe-area-inset-top));background-color:var(--char);overflow:hidden;scroll-snap-align:start;isolation:isolate}
-#looks:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(75% 46% at 50% 44%,#ffffff3d,transparent),linear-gradient(transparent 62%,#0000004d 82%,#0009)}
+#looks:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(75% 46% at 50% 44%,#ffffff3d,transparent),linear-gradient(#00000052 100px,transparent 190px),linear-gradient(transparent 62%,#0000004d 82%,#0009)}
 .chips{display:flex;gap:4px;overflow-x:auto;padding:0 calc(var(--edge) - 10px);scrollbar-width:none;justify-content:safe center;z-index:3}
-.chips button{min-height:44px;padding:0 10px;font-size:15px;white-space:nowrap;position:relative;opacity:.82}
+.chips button{min-height:44px;padding:0 10px;font-size:15px;white-space:nowrap;position:relative;opacity:.92}
 .chips button[aria-pressed=true]{opacity:1;font-weight:600}
 .chips button:after{content:"";position:absolute;left:10px;right:10px;bottom:6px;height:2px;background:var(--stitch);clip-path:inset(0 100% 0 0);transition:clip-path .5s var(--out)}
 .chips button[aria-pressed=true]:after{clip-path:inset(0)}
