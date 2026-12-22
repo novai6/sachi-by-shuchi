@@ -23,7 +23,7 @@ const LOOKS = [
   {"n": 20, "name": "Badami", "means": "almond", "type": "Gilets", "one": "Gilet", "say": "A long taupe vest with plush cream lapels and matching pocket trims.", "c": "#94693f", "r": 0.33, "film": true, "stills": [1, 3, 2, 4]},
   {"n": 21, "name": "Mogra", "means": "white jasmine", "type": "Jackets", "one": "Jacket", "say": "A long-sleeved ivory jacket with a textured collar and twin metal clasps.", "c": "#3d454e", "r": 0.338, "film": true, "stills": [2, 1, 4, 3]},
   {"n": 22, "name": "Tara", "means": "a star", "type": "Jackets", "one": "Jacket", "say": "An ivory jacket with a dotted navy yoke, dark edging and striped cuffs.", "c": "#3c7ba6", "r": 0.334, "film": false, "stills": []},
-  {"n": 23, "name": "Dalchini", "means": "cinnamon", "type": "Gilets", "one": "Gilet", "say": "A warm brown biker vest with metallic studs and an adjustable tie at the hem.", "c": "#2d5945", "r": 0.463, "film": true, "stills": [1, 2, 3]},
+  {"n": 23, "name": "Dalchini", "means": "cinnamon", "type": "Gilets", "one": "Gilet", "say": "A warm brown biker vest with metallic studs and an adjustable tie at the hem.", "c": "#2d5945", "r": 0.312, "film": true, "stills": [1, 2, 3]},
   {"n": 24, "name": "Mehfil", "means": "a gathering", "type": "Gilets", "one": "Gilet", "say": "A wine-patterned sleeveless jacket with blue lapels and a tied waist.", "c": "#4c6250", "r": 0.334, "film": false, "stills": []}
 ]
 
